@@ -1,0 +1,17 @@
+plugins {
+    id 'base'
+}
+
+version = providers.gradleProperty('project_version').get()
+group = providers.gradleProperty('maven_group').get()
+
+// A single root command builds both deliverables.
+tasks.named('build') {
+    dependsOn(':client-mod:build', ':launcher:build')
+}
+
+tasks.register('buildAll') {
+    group = 'build'
+    description = 'Builds the Fabric mod and the desktop launcher.'
+    dependsOn(':client-mod:build', ':launcher:build')
+}

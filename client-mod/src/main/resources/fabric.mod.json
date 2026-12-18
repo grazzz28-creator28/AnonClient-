@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "anonclient",
+  "version": "${version}",
+  "name": "AnonClient",
+  "description": "A client-side ClickGUI and HUD prototype for Minecraft 1.21.11.",
+  "authors": [
+    "AnonClient"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.anonclient.AnonClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

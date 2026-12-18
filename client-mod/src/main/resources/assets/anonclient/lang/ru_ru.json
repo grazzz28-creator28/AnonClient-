@@ -1,0 +1,8 @@
+{
+  "key.anonclient.open_gui": "Открыть ClickGUI AnonClient",
+  "key.anonclient.zoom": "Приближение (удерживать)",
+  "key.anonclient.toggle_fullbright": "Переключить Fullbright",
+  "key.anonclient.toggle_sprint": "Переключить AutoSprint",
+  "key.anonclient.toggle_auto_tool": "Переключить AutoTool",
+  "key.anonclient.toggle_triggerbot": "Переключить TriggerBot"
+}
